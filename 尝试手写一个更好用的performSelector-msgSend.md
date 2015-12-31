@@ -2,7 +2,6 @@
 ###————这其实是一个NSInvocation练习作业
 
 
-##[GitHub vk_msgSend](https://github.com/Awhisper/vk_msgSend)
 ##引子
 - 工作中难免会遇到一些场景，开发的时候不想引入整个头文件，但是又想调用一些方法
 - 动态创建，动态调用看起来比较酷
